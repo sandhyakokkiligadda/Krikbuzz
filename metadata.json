@@ -1,0 +1,6 @@
+{
+  "name": "Krikbuzz Live",
+  "description": "AI-powered real-time cricket match centre with live ball-by-ball simulation, WebSocket commentary, transparent win probability analytics, fan community moderation, and Ask the Match assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
